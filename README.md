@@ -1,4 +1,21 @@
+<div align="center">
+
 # MATLAB Image Studio
+
+### MATLAB 图像处理工作台
+
+**Interactive Image Processing GUI**
+
+![MATLAB](https://img.shields.io/badge/MATLAB-App-E16737?logo=mathworks&logoColor=white)
+![GUI](https://img.shields.io/badge/interface-desktop%20GUI-2563EB)
+![Image Processing](https://img.shields.io/badge/domain-image%20processing-7C3AED)
+![Local](https://img.shields.io/badge/runtime-local-0A7B83)
+
+集图像变换、增强、滤波、边缘检测、形态学与阈值分割于一体的交互式桌面程序。
+
+[文件说明](#文件) · [运行方法](#运行方法) · [功能概览](#已做功能) · [使用备注](#备注)
+
+</div>
 
 一个用 MATLAB 写的图像处理小程序，界面里可以打开图片、查看原图和处理结果，并对当前结果继续做处理。
 
